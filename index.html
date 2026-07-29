@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="be">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f7f1df">
+  <meta name="description" content="Бальбута ад простага да складанага — інтэрактыўны курс для беларускамоўных">
+  <title>Bu samoje! — курс бальбуты</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=2026072804">
+</head>
+<body>
+  <a class="skip" href="#main">Да зместу</a>
+  <header class="topbar">
+    <button class="brand" data-view="path" aria-label="На галоўную"><span class="brand-mark">B</span><span>Бальбута</span></button>
+    <nav aria-label="Галоўная навігацыя">
+      <button class="nav-btn active" data-view="path"><span>⌁</span> Курс</button>
+      <button class="nav-btn" data-view="dictionary"><span>Aa</span> Слоўнік</button>
+      <button class="nav-btn" data-view="grammar"><span>§</span> Граматыка</button>
+    </nav>
+    <div class="stats" aria-label="Прагрэс">
+      <span title="Серыя заняткаў">🔥 <b id="streak">0</b></span>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="path-view" class="view active" aria-labelledby="course-title">
+      <div class="course-head">
+        <div>
+          <p class="eyebrow">БЕЛАРУСКАЯ → БАЛЬБУТА</p>
+          <h1 id="course-title">Balbu da bu samoje!</h1>
+          <p>Гавары і будзь вольны. 24 урокі: ад першых слоў да цэлых сказаў паводле афіцыйнай граматыкі.</p>
+        </div>
+        <div class="mascot" aria-hidden="true"><span>◉</span><span class="mouth">⌣</span><i>bu!</i></div>
+      </div>
+      <div class="progress-card">
+        <div><span id="progress-label">0 з 24 урокаў</span><strong id="progress-percent">0%</strong></div>
+        <div class="progress-track"><i id="progress-bar"></i></div>
+      </div>
+      <div id="course-path" class="course-path"></div>
+    </section>
+
+    <section id="dictionary-view" class="view" aria-labelledby="dict-title">
+      <div class="page-head"><p class="eyebrow">BALBUTEJLE</p><h1 id="dict-title">Слоўнік</h1><p>Аўтарскі Бальбута-беларускі слоўнік. Шукай на любой з дзвюх моў.</p></div>
+      <label class="search"><span>⌕</span><input id="dict-search" type="search" placeholder="Напрыклад: laputa або кот" autocomplete="off"><kbd>/</kbd></label>
+      <div class="dict-meta"><span id="dict-count"></span><span>Крыніца: <a href="https://balbuta.tilda.ws/gramutabalbutima" target="_blank" rel="noreferrer">Gramuta Balbutima 2022 ↗</a></span></div>
+      <div id="dictionary-list" class="dictionary-list"></div>
+    </section>
+
+    <section id="grammar-view" class="view" aria-labelledby="grammar-title">
+      <div class="page-head"><p class="eyebrow">GRAMUTA BALBUTIMA</p><h1 id="grammar-title">10 простых і канчатковых правілаў</h1><p>Кароткі даведнік. Прыклады і фармулёўкі паходзяць з афіцыйнай граматыкі.</p></div>
+      <div id="grammar-list" class="grammar-list"></div>
+      <aside class="source-note"><b>Пра крыніцу</b><p>Курс складзены паводле старонкі «Бальбута. Граматыка і слоўнік. Варыянт Каштанкі. Пад рэдакцыяй Наталі фон Штайнфрэсэр».</p><a href="https://balbuta.tilda.ws/gramutabalbutima" target="_blank" rel="noreferrer">Адкрыць арыгінал ↗</a></aside>
+    </section>
+  </main>
+
+  <dialog id="lesson-dialog" class="lesson-dialog">
+    <div class="lesson-shell">
+      <header class="lesson-top">
+        <button id="close-lesson" class="icon-btn" aria-label="Выйсці з урока">×</button>
+        <div class="lesson-progress"><i id="lesson-progress-bar"></i></div>
+        <div class="lesson-status" aria-label="Серыя заняткаў">
+          <div class="lesson-mascot" aria-hidden="true"><i></i></div>
+          <span>🔥 <b id="lesson-streak">0</b></span>
+        </div>
+      </header>
+      <div id="lesson-content" class="lesson-content"></div>
+      <footer id="lesson-footer" class="lesson-footer"><div id="feedback" role="status"></div><button id="check-answer" class="primary">Праверыць</button></footer>
+    </div>
+  </dialog>
+  <script src="data.js?v=2026072803"></script>
+  <script src="exercise-engine.js?v=20260728"></script>
+  <script src="app.js?v=20260728"></script>
+</body>
+</html>
