@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Balbu!</title>
+  <path fill="#f7f1df" d="M0 0h64v64H0z"/>
+  <path
+    fill="#58a33f"
+    stroke="#263127"
+    stroke-width="3"
+    stroke-linejoin="round"
+    d="M11 34c0-14 8-25 22-25 13 0 22 10 22 24 0 15-9 24-23 24-13 0-21-9-21-23Z"
+  />
+  <circle cx="25" cy="31" r="2.5" fill="#263127"/>
+  <circle cx="41" cy="31" r="2.5" fill="#263127"/>
+  <path
+    fill="none"
+    stroke="#263127"
+    stroke-width="3"
+    stroke-linecap="round"
+    d="M26 41c4 4 9 4 13 0"
+  />
+  <path
+    fill="#fffaf0"
+    stroke="#263127"
+    stroke-width="2"
+    stroke-linejoin="round"
+    d="M39 5h19v14H47l-5 4 1-4h-4Z"
+  />
+  <text
+    x="48.5"
+    y="15"
+    fill="#263127"
+    font-family="monospace"
+    font-size="8"
+    font-weight="700"
+    text-anchor="middle"
+  >bu!</text>
+</svg>
