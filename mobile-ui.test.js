@@ -17,4 +17,7 @@ assert.match(css, /\.lesson-status\{display:flex/, 'статус павінен 
 assert.match(css, /@media\(max-width:700px\)[\s\S]*\.lesson-status\{display:flex/, 'статус павінен паказвацца на мабільным экране');
 assert.match(app, /#lesson-streak.*state\.streak/, 'стрык трэнажора павінен сінхранізавацца са станам');
 assert.doesNotMatch(css, /\.lesson-card:hover\s*\{/, 'hover не павінен ператвараць картку ў кантэйнер і зрушваць кружок на touch-экране');
+assert.match(html, /class="eyebrow-arrow"[^>]*aria-hidden="true"/, 'стрэлка назвы моў павінна мець асобны элемент для дакладнага выраўноўвання');
+assert.match(css, /\.course-head \.eyebrow\{display:flex;align-items:center/, 'радок напрамку курса павінен выраўноўваць усе элементы па цэнтры');
+assert.match(css, /\.eyebrow-arrow\{[^}]*line-height:1[^}]*transform:translateY\(-1px\)/, 'стрэлка павінна мець аптычную папраўку ўверх');
 console.log('mobile-ui: маскот, стрык і стабільны шлях урокаў правераны');
